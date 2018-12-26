@@ -22,10 +22,13 @@ la doc des web services est consultable via swagger à l'url localhost:8280:/swa
 
 
 
-Après 
-
-Le déploiement de l'application se fera sur un serveur Amazon.
+Evolutions à venir (boite à idée):
+* Aspirer le contenu d'un site de jeu de société pour alimenter la base en volumétrie
+* Gestion des logs via ELK
+* Le déploiement de l'application se fera sur un serveur Amazon.
 Il reste à étudier Amazon Registry pour stocker directement des images docker.
+* Un serveur jenkins dockerisé peut être utilisé pour les builds sur Amazon
+* Utilisation d'une autentification forte via google authentificator.
 
 
 
