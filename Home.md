@@ -16,6 +16,9 @@ Le projet est https://github.com/jginguene/ludotheque-rest/.
 Il faut lancer la classe AppApplication.java.
 Le serveur se lance sur le port 8280 (changeable via server.port dans application.properties).
 
+la doc des web services est consultable via swagger à l'url localhost:8280:/swagger-ui.html
+![](https://github.com/jginguene/ludotheque-rest/blob/master/doc/swagger.PNG)
+
 
 
 
